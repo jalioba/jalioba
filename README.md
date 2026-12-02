@@ -59,7 +59,7 @@
 
 
 ![Figma](https://img.shields.io/badge/figma-%239e3569.svg?style=for-the-badge&logo=figma&logoColor=white) 
-![VSCode](https://img.shields.io/badge/vscode-icon?style=for-the-badge&logo=vencord&logoColor=white&labelColor=%233E82E5&color=%233E82E5)
+![VSCodium](https://img.shields.io/badge/vscodium-icon?style=for-the-badge&logo=VSCodium&logoColor=white&labelColor=%233E82E5&color=%233E82E5)
 ![Goland](https://img.shields.io/badge/goland-icon?style=for-the-badge&logo=goland&labelColor=%2313ADC7&color=%2313ADC7)
 ![Datagrip](https://img.shields.io/badge/datagrip-icon?style=for-the-badge&logo=datagrip&labelColor=%23FF0069&color=%23FF0069)
 
