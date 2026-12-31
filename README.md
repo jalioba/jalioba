@@ -1,36 +1,34 @@
-##  GitHub:
 
-<div align="center">
-  
-```bash
-              ___                __                  
- __          /\_ \    __        /\ \                 
-/\_\     __  \//\ \  /\_\    ___\ \ \____     __     
-\/\ \  /'__`\  \ \ \ \/\ \  / __`\ \ '__`\  /'__`\   
- \ \ \/\ \L\.\_ \_\ \_\ \ \/\ \L\ \ \ \L\ \/\ \L\.\_ 
- _\ \ \ \__/.\_\/\____\\ \_\ \____/\ \_,__/\ \__/.\_\
-/\ \_\ \/__/\/_/\/____/ \/_/\/___/  \/___/  \/__/\/_/
-\ \____/                                             
- \/___/                                              
+```fish
+
+> fastfetch
+
+```
+<img align="left" src="ascii-art.png" alt="banner" width="320" /> 
+
+```swift
+jalioba@archlinux
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+OS: Arch Linux x𝟪𝟦_𝟨𝟦
+Host: ASUS Zenbook S𝟣𝟨
+Location: Kazakhstan, Astana
+Shell: fish
+Terminal: ghostty
+Status: student
+WM: umbriel
+Languages: JS, TS, Csharp, Go, Python, SQL
+Learning: Kubernetes & Go
+CodeEditor: VSCodium
 ```
 
-</div>
-  
-##  About Me:
-<div align="center">
-
-```bash
-╭───────────────────────────────────────────────────────────╮
-│           === [👤 Self-taught developer 👤] ===           │
-│                                                           │
-│            🧑‍💻 Junior full-stack programmer 🧑‍💻             │
-│            📘 International college student 📘            │
-│             ⭐ Avid hackathon participant ⭐              │
-│                  🧑🏻‍🎓Learning Kuber & Go🧑🏻‍🎓                  │
-╰───────────────────────────────────────────────────────────╯
-```
-
-</div>
+<p align="left">
+  &nbsp;
+  <img alt="#474342" src="https://via.placeholder.com/15/474342/000000?text=+" width="25" height="20" />
+  <img alt="#fbedf6" src="https://via.placeholder.com/15/fbedf6/000000?text=+" width="25" height="20" />
+  <img alt="#c9594d" src="https://via.placeholder.com/15/6A6A6A/000000?text=+" width="25" height="20" />
+  <img alt="#f8b9b2" src="https://via.placeholder.com/15/79DE83/000000?text=+" width="25" height="20" />
+  <img alt="#ae9c9d" src="https://via.placeholder.com/15/79C0FF/000000?text=+" width="25" height="20" />
+</p>
 
 
 ##  Tech Stack:
@@ -60,7 +58,7 @@
 
 ##  GitHub Stats:
 <div align="center">
-  <img src="https://github-stats-card.main-b9d.workers.dev/" alt="stats" />
+  <img src="https://github-stats-card.main-b9d.workers.dev" alt="stats" />
 </div>
 
 
