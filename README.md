@@ -31,6 +31,7 @@ CodeEditor: VSCodium
   <img alt="#ae9c9d" src="https://via.placeholder.com/15/79C0FF/000000?text=+" width="25" height="20" />
 </p>
 
+<br>
 
 ##  Tech Stack:
 ![JavaScript](https://img.shields.io/badge/javasctipt-badge?style=for-the-badge&logo=javascript&logoColor=%23ffffff&labelColor=%23b5a316&color=%23b5a316)
