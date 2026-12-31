@@ -16,7 +16,8 @@ Shell: fish
 Terminal: ghostty
 Status: student
 WM: umbriel
-Languages: JS, TS, Csharp, Go, Python, SQL
+Languages: JS, TS, Python, 
+           Go, C#, SQL
 Learning: Kubernetes & Go
 CodeEditor: VSCodium
 ```
